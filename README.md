@@ -98,7 +98,7 @@ ML.NET · multi-agent workflows · semantic/episodic memory · GitHub Actions ·
 
 ## 📫 Connect  
 **LinkedIn:** https://www.linkedin.com/in/leonardo-rojo  
-**GitHub:** https://github.com/leorufus  
+**GitHub:** https://github.com/leonardorojo  
 
 If you work in structural engineering, BIM automation or AI-powered design tools, feel free to reach out.  
 I'm open to collaboration.
